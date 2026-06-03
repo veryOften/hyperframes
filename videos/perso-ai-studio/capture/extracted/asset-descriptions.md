@@ -1,0 +1,66 @@
+# Asset Descriptions
+
+One line per file. Read this instead of opening every image individually.
+
+- 11ksgbizorsg4pjdnuoif6mkhi.svg — 0KB, 11ksgbizorsg4pjdnuoif6mkhi
+- 1iu4nfjyb5oeygxmlkdlc6rz4hw.png — 53KB, 1iu4nfjyb5oeygxmlkdlc6rz4hw
+- 3k6xs0dts3tma4zinodaxybtpe.png — 321KB, 3k6xs0dts3tma4zinodaxybtpe
+- 3o1eyvdoqw811gmw43anqsag.png — 71KB, 3o1eyvdoqw811gmw43anqsag
+- 5x0b5cdwaiqmokffginn5gay.svg — 3KB, 5x0b5cdwaiqmokffginn5gay
+- 6ttbkxggwgqcaj4do2qedxxmgm.svg — 0KB, 6ttbkxggwgqcaj4do2qedxxmgm
+- 6u6xlwtehguc7iiqi5zutl6t4.png — 29KB, 6u6xlwtehguc7iiqi5zutl6t4
+- 8jmcwdp0sscsh6tnymztbinw.png — 84KB, 8jmcwdp0sscsh6tnymztbinw
+- bcjapqtmz7s6t0tjefpfppwqaw.png — 40KB, bcjapqtmz7s6t0tjefpfppwqaw
+- e3vyz6ep9jzypufxkjmyczpqym.png — 69KB, e3vyz6ep9jzypufxkjmyczpqym
+- e4odupgq481mbkxyuwusxdsnmk.png — 15KB, e4odupgq481mbkxyuwusxdsnmk
+- e8vfdupgb89nzztnx3sfuorpy.png — 145KB, e8vfdupgb89nzztnx3sfuorpy
+- favicon.webp — 2KB, favicon
+- flxrn4rajvrrmfkcbwipgc6yim.png — 17KB, flxrn4rajvrrmfkcbwipgc6yim
+- fuvrte4oocffhaqo4mvkpsryga.png — 128KB, fuvrte4oocffhaqo4mvkpsryga
+- gpa1d5zsptt63k9e65zra7fw.png — 84KB, gpa1d5zsptt63k9e65zra7fw
+- gr0hs7z9kpz3psjyqqzkr94nwoy.png — 99KB, gr0hs7z9kpz3psjyqqzkr94nwoy
+- h2bihxi2wrijcbexxp3rkxsgz4.png — 72KB, h2bihxi2wrijcbexxp3rkxsgz4
+- hj2sajecfa0phjwo9kkye3nw07k.png — 48KB, hj2sajecfa0phjwo9kkye3nw07k
+- ibju2u4hlkef8hwwddyo4jjn56m.png — 54KB, ibju2u4hlkef8hwwddyo4jjn56m
+- ilpuiuto54kbydzqdfmaivxwxii.png — 33KB, ilpuiuto54kbydzqdfmaivxwxii
+- jcn2n8aslijp2es9vtnkue5g4c.png — 20KB, jcn2n8aslijp2es9vtnkue5g4c
+- krtduasu9jkccaxje9y1n28.png — 125KB, krtduasu9jkccaxje9y1n28
+- mug2xu82iv1lfokh3ob1z0balb0.png — 109KB, mug2xu82iv1lfokh3ob1z0balb0
+- nuscyy0agrv84kf9hm5y1j5fhsw.png — 63KB, nuscyy0agrv84kf9hm5y1j5fhsw
+- og-image.png — 177KB, og image
+- oiovpsyccmcupzaehctbv7ognxi.png — 17KB, oiovpsyccmcupzaehctbv7ognxi
+- ojcchfnya0knugonosrp9qsaq.png — 29KB, ojcchfnya0knugonosrp9qsaq
+- olwwer8awhypccnhtsh54jymi4a.png — 16KB, olwwer8awhypccnhtsh54jymi4a
+- omljmmoogfvecpukvrj3edrs9qu.png — 57KB, omljmmoogfvecpukvrj3edrs9qu
+- ot4zenirxxbulr2lru35jqmye.png — 30KB, ot4zenirxxbulr2lru35jqmye
+- oxvllmnxgdb4o6vywrgmffhr9y.webp — 15KB, oxvllmnxgdb4o6vywrgmffhr9y
+- qzzxuxvnpi2myb3egszayi9xcys.png — 29KB, qzzxuxvnpi2myb3egszayi9xcys
+- r9rcnqe5gtszytnhasfgaqngq.png — 392KB, r9rcnqe5gtszytnhasfgaqngq
+- sjpe6rdprrxzqikek7vnvbyfe.png — 58KB, sjpe6rdprrxzqikek7vnvbyfe
+- ulf1jqywz9khlstks8mbta.png — 20KB, ulf1jqywz9khlstks8mbta
+- w5nu7brxomrp5ijqyjeqdzs84.png — 85KB, w5nu7brxomrp5ijqyjeqdzs84
+- xoitdwajoblb5xbko8rvgqsn2do.png — 100KB, xoitdwajoblb5xbko8rvgqsn2do
+- yczxks9usx6goibzsolcmkqshok.png — 25KB, yczxks9usx6goibzsolcmkqshok
+- yqiztfuo4tgydnrnmt9wtcjiwug.png — 20KB, yqiztfuo4tgydnrnmt9wtcjiwug
+- yurrllmqt3ghxnz5zbqbang80do.png — 74KB, yurrllmqt3ghxnz5zbqbang80do
+- svgs/icon-0.svg — icon: icon 0
+- svgs/icon-1.svg — icon: icon 1
+- svgs/svg85343226-1156.svg — icon: svg85343226_1156
+- fonts/5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2 — font file
+- fonts/8exwVHJy2DhJ4N5prYlVMrEKmQ.woff2 — font file
+- fonts/EOr0mi4hNtlgWNn9if640EZzXCo.woff2 — font file
+- fonts/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2 — font file
+- fonts/I11LrmuBDQZweplJ62KkVsklU5Y.woff2 — font file
+- fonts/Ig8B8nzy11hzIWEIYnkg91sofjo.woff2 — font file
+- fonts/JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2 — font file
+- fonts/OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2 — font file
+- fonts/UTeedEK21hO5jDxEUldzdScUqpg.woff2 — font file
+- fonts/UjFZPDy3qGuDktQM4q9CxhKfIa8.woff2 — font file
+- fonts/Y9k9QrlZAqio88Klkmbd8VoMQc.woff2 — font file
+- fonts/qITWJ2WdG0wrgQPDb8lvnYnTXDg.woff2 — font file
+- fonts/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4x2hg2a2c.woff2 — font file
+- fonts/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4x5hg2a2c.woff2 — font file
+- fonts/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4xpxg2a2c.woff2 — font file
+- fonts/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4xtRg2a2c.woff2 — font file
+- fonts/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4xthg2a2c.woff2 — font file
+- fonts/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4xuhg2a2c.woff2 — font file

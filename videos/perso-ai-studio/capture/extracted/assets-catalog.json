@@ -1,0 +1,1346 @@
+[
+  {
+    "url": "https://framerusercontent.com/images/zHyNTMgijZXq1vvHT782izPcTE.webp?width=389&height=64",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": null,
+    "aboveFold": true
+  },
+  {
+    "url": "https://framerusercontent.com/images/r9RCNQE5gtsZYTnHAsFGaQngQ.png?width=2880&height=1800",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Hero image",
+    "description": "Hero image",
+    "nearestHeading": "글로벌 최초,한국인 AI 휴먼 특화 영상 제작 서비스",
+    "sectionClasses": "framer-k2vri7",
+    "aboveFold": true
+  },
+  {
+    "url": "https://framerusercontent.com/images/r9RCNQE5gtsZYTnHAsFGaQngQ.png?scale-down-to=512&width=2880&height=1800",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "Hero image",
+    "description": "Hero image",
+    "nearestHeading": "글로벌 최초,한국인 AI 휴먼 특화 영상 제작 서비스",
+    "sectionClasses": "framer-k2vri7",
+    "aboveFold": true
+  },
+  {
+    "url": "https://framerusercontent.com/images/r9RCNQE5gtsZYTnHAsFGaQngQ.png?scale-down-to=1024&width=2880&height=1800",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "Hero image",
+    "description": "Hero image",
+    "nearestHeading": "글로벌 최초,한국인 AI 휴먼 특화 영상 제작 서비스",
+    "sectionClasses": "framer-k2vri7",
+    "aboveFold": true
+  },
+  {
+    "url": "https://framerusercontent.com/images/r9RCNQE5gtsZYTnHAsFGaQngQ.png?scale-down-to=2048&width=2880&height=1800",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "Hero image",
+    "description": "Hero image",
+    "nearestHeading": "글로벌 최초,한국인 AI 휴먼 특화 영상 제작 서비스",
+    "sectionClasses": "framer-k2vri7",
+    "aboveFold": true
+  },
+  {
+    "url": "https://framerusercontent.com/images/OlqC05RJtpMbECskiUOnkLE0Ys.webp?width=95&height=32",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": null,
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/US64TcGG916V6k4UbdT1X1RXs4.webp?width=126&height=32",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": null,
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/BJmlYztajd12Ka0rOU0Dwqh6OcM.webp?width=126&height=24",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": null,
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/ioqLAmNbRoqq0xqlDzVUzhjmWw.webp?width=151&height=32",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": null,
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/NHkaQUlnitqTBB0wFAaeuE4wI.webp?width=184&height=32",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": null,
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/U2uMgqjpKyvpHBjE4hAa2YC1ZBE.webp?width=227&height=32",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": null,
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/OIovPSyCCMCUpZaEHCtBV7OgnXI.png?width=240&height=324",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "sectionClasses": "framer-1fauj2i",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/Jcn2N8AsLIJp2ES9vTNkUe5g4c.png?width=240&height=336",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "sectionClasses": "framer-1fauj2i",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/YCzXkS9uSX6GoiBzsolCMKQShOk.png?width=240&height=432",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "sectionClasses": "framer-1fauj2i",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/ILPUiUTo54KbydzqDFMAiVxWxII.png?width=240&height=432",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "sectionClasses": "framer-1fauj2i",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/QR1Otic3KAcSVY6VmRgBnv0MH8I.png?width=240&height=192",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "м",
+    "description": "м",
+    "sectionClasses": "framer-1fauj2i",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/e4odUpgQ481mBkXyuWuSXdsnMk.png?width=240&height=336",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "sectionClasses": "framer-1fauj2i",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/iBJu2u4HlkEf8HwwDdyo4JJN56M.png?scale-down-to=1024&width=1440&height=2160",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/ot4ZenIrxxBulR2Lru35JQMYE.png?width=720&height=416",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "UI",
+    "description": "UI",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/ot4ZenIrxxBulR2Lru35JQMYE.png?scale-down-to=512&width=720&height=416",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "UI",
+    "description": "UI",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/gr0Hs7Z9kpz3PSJyqqzKr94NwoY.png?width=720&height=1080",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/gr0Hs7Z9kpz3PSJyqqzKr94NwoY.png?scale-down-to=1024&width=720&height=1080",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/oLwwER8awhyPCCNhtSH54JyMi4A.png?width=1290&height=289",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "UI",
+    "description": "UI",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/oLwwER8awhyPCCNhtSH54JyMi4A.png?scale-down-to=512&width=1290&height=289",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "UI",
+    "description": "UI",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/oLwwER8awhyPCCNhtSH54JyMi4A.png?scale-down-to=1024&width=1290&height=289",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "UI",
+    "description": "UI",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/3K6Xs0dTs3tMa4ZINoDAxYBTPE.png?scale-down-to=1024&width=1380&height=1080",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/8jmcWdP0ssCSh6tNYmZtBInw.png?width=720&height=1080",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/8jmcWdP0ssCSh6tNYmZtBInw.png?scale-down-to=1024&width=720&height=1080",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/6u6XlWTEHgUC7IiQi5ZUtl6t4.png?width=720&height=405",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "sectionClasses": "framer-slideshow framer-slideshow-axis-y",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/6u6XlWTEHgUC7IiQi5ZUtl6t4.png?scale-down-to=512&width=720&height=405",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "sectionClasses": "framer-slideshow framer-slideshow-axis-y",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/FlxRn4raJvRrmfKcbwIPGc6YIM.png?width=480&height=270",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "sectionClasses": "framer-slideshow framer-slideshow-axis-y",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/3O1EYvDoQW811GMW43AnQSag.png?width=720&height=405",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "sectionClasses": "framer-slideshow framer-slideshow-axis-y",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/3O1EYvDoQW811GMW43AnQSag.png?scale-down-to=512&width=720&height=405",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "sectionClasses": "framer-slideshow framer-slideshow-axis-y",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/yqiZTfUO4tgydNRNMt9wTCJIwUg.png?width=720&height=405",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "sectionClasses": "framer-slideshow framer-slideshow-axis-y",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/yqiZTfUO4tgydNRNMt9wTCJIwUg.png?scale-down-to=512&width=720&height=405",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "sectionClasses": "framer-slideshow framer-slideshow-axis-y",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/6tTbkXggWgQCAJ4DO2QEdXXmgM.svg?arrow=left",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Back Arrow",
+    "description": "Back Arrow",
+    "sectionClasses": "framer-slideshow framer-slideshow-axis-y",
+    "aboveFold": true
+  },
+  {
+    "url": "https://framerusercontent.com/images/11KSGbIZoRSg4pjdnUoif6MKHI.svg?arrow=right",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Next Arrow",
+    "description": "Next Arrow",
+    "sectionClasses": "framer-slideshow framer-slideshow-axis-y",
+    "aboveFold": true
+  },
+  {
+    "url": "https://framerusercontent.com/images/w0hXXOyerlZWKWBsnJ7Y4gYz1Dk.png?width=828&height=128",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "UI",
+    "description": "UI",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/w0hXXOyerlZWKWBsnJ7Y4gYz1Dk.png?scale-down-to=512&width=828&height=128",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "UI",
+    "description": "UI",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/KrtduASU9JkccaXJe9y1n28.png?scale-down-to=1024&width=1380&height=1081",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/YOjB7v7oYUuqgVwYKfdVtnHj8.png?width=383&height=459",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "UI",
+    "description": "UI",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/E8vfduPGB89NZZtNX3SfUOrPY.png?width=720&height=1080",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/E8vfduPGB89NZZtNX3SfUOrPY.png?scale-down-to=1024&width=720&height=1080",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/OmljMmOogfVECPuKvrj3EdRS9QU.png?width=720&height=1080",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/OmljMmOogfVECPuKvrj3EdRS9QU.png?scale-down-to=1024&width=720&height=1080",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "Features",
+    "description": "Features",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-cveuoy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/GPa1d5zspTt63k9e65ZRa7fw.png?width=404&height=726",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/sjpE6rdPrRxZqiKeK7vnVBYfE.png?width=404&height=324",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/h2biHxi2wRIjcbeXXp3RkXSgZ4.png?width=404&height=566",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/xoiTdwAjoBlB5XbKo8Rvgqsn2do.png?width=404&height=545",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/qZzXUXVNpI2Myb3eGSzAYi9xcYs.png?width=404&height=565",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/mUG2xU82iv1lFoKH3OB1z0BaLB0.png?width=404&height=774",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/fUvrTe4ooCFfhaqo4MvKPsryGA.png?width=404&height=746",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "м",
+    "description": "м",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/NUScyy0AGrv84Kf9HM5y1j5fHSw.png?width=404&height=303",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/W5nu7BRXOMrp5ijqYjEqdzS84.png?width=404&height=546",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/YuRrlLMqt3ghXnz5ZbQbANg80do.png?width=404&height=585",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/ulf1JqYWz9KHLstkS8MbTA.png?width=404&height=546",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/1Iu4nFJyB5OEyGxMLkDLc6rz4hw.png?width=404&height=243",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/E3vYZ6EP9JzYpuFXKjmYcZPQYM.png?width=404&height=504",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/Hj2SAJECFA0PHjWO9kKYE3NW07k.png?width=404&height=646",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/oJCchFNYa0KNugoNOsRP9QsAQ.png?width=404&height=303",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Inspiration",
+    "description": "Inspiration",
+    "nearestHeading": "Inspiration for creation",
+    "sectionClasses": "framer-63ygwn",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/AKicIYT0VFISAfL0bFJArXt0.png?width=78&height=78",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Testimonial",
+    "description": "Testimonial",
+    "nearestHeading": "Creators love  STUDIO PERSO",
+    "sectionClasses": "framer-5t0zgy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/rUAwnaMkc8ygDVYGbXk4OaDmwM.png?width=78&height=78",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Testimonial",
+    "description": "Testimonial",
+    "nearestHeading": "Creators love  STUDIO PERSO",
+    "sectionClasses": "framer-5t0zgy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/9BLPjnDxPZDg69Jzo6SnO4FToVQ.png?width=78&height=78",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Testimonial",
+    "description": "Testimonial",
+    "nearestHeading": "Creators love  STUDIO PERSO",
+    "sectionClasses": "framer-5t0zgy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/iLFXNRxmDlh1tAH0rLl4bUxxanQ.png?width=78&height=78",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Testimonial",
+    "description": "Testimonial",
+    "nearestHeading": "Creators love  STUDIO PERSO",
+    "sectionClasses": "framer-5t0zgy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/rBoFyWwFiJS9B8yWd6fnhPESo.png?width=78&height=78",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Testimonial",
+    "description": "Testimonial",
+    "nearestHeading": "Creators love  STUDIO PERSO",
+    "sectionClasses": "framer-5t0zgy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/qAgLtxPalasAUxHdmxJNPwb3qkk.png?width=78&height=78",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Testimonial",
+    "description": "Testimonial",
+    "nearestHeading": "Creators love  STUDIO PERSO",
+    "sectionClasses": "framer-5t0zgy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/99RteXZJi40U7Y4f7BybvURLR8.png?width=78&height=78",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Testimonial",
+    "description": "Testimonial",
+    "nearestHeading": "Creators love  STUDIO PERSO",
+    "sectionClasses": "framer-5t0zgy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/9gwJ5uA394CrJFwQPgqWKwR6rw.png?width=78&height=78",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Testimonial",
+    "description": "Testimonial",
+    "nearestHeading": "Creators love  STUDIO PERSO",
+    "sectionClasses": "framer-5t0zgy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/scbZ6l2IOlMpnEcRxCrUPa98CQ4.png?width=78&height=78",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "Testimonial",
+    "description": "Testimonial",
+    "nearestHeading": "Creators love  STUDIO PERSO",
+    "sectionClasses": "framer-5t0zgy",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/BCjApqTmz7S6T0tjeFpfpPWQAw.png?width=2000&height=668",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": "Applicable Industry",
+    "description": "Applicable Industry",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-2yjn8p",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/BCjApqTmz7S6T0tjeFpfpPWQAw.png?scale-down-to=512&width=2000&height=668",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "Applicable Industry",
+    "description": "Applicable Industry",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-2yjn8p",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/BCjApqTmz7S6T0tjeFpfpPWQAw.png?scale-down-to=1024&width=2000&height=668",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": "Applicable Industry",
+    "description": "Applicable Industry",
+    "nearestHeading": "Core features",
+    "sectionClasses": "framer-2yjn8p",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/5X0B5CDWaIQmoKffGINn5GAY.svg?width=771&height=153",
+    "type": "Image",
+    "contexts": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "notes": null,
+    "sectionClasses": "framer-JLWdE framer-yv9urm framer-v-yv9urm",
+    "aboveFold": false
+  },
+  {
+    "url": "https://framerusercontent.com/images/5X0B5CDWaIQmoKffGINn5GAY.svg?scale-down-to=512&width=771&height=153",
+    "type": "Image",
+    "contexts": [
+      "img[srcset]"
+    ],
+    "notes": null,
+    "sectionClasses": "framer-JLWdE framer-yv9urm framer-v-yv9urm",
+    "aboveFold": false
+  },
+  {
+    "url": "https://asset.perso.ai/videos/studio_perso/usecase_01.mp4",
+    "type": "Video",
+    "contexts": [
+      "video[src]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://asset.perso.ai/videos/studio_perso/usecase_02.mp4",
+    "type": "Video",
+    "contexts": [
+      "video[src]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://asset.perso.ai/videos/studio_perso/usecase_03.mp4",
+    "type": "Video",
+    "contexts": [
+      "video[src]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://asset.perso.ai/videos/studio_perso/usecase_04.mp4",
+    "type": "Video",
+    "contexts": [
+      "video[src]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://asset.perso.ai/videos/studio_perso/usecase_05.mp4",
+    "type": "Video",
+    "contexts": [
+      "video[src]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://asset.perso.ai/videos/studio_perso/dynamic_avatar.mp4",
+    "type": "Video",
+    "contexts": [
+      "video[src]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/images/OXVlLmnXGDB4O6VYWrGMFfHR9Y.webp?width=960&height=540",
+    "type": "Image",
+    "contexts": [
+      "video[poster]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/images/gnaMoWZISmfAvRAHDNq8TLns0.webp",
+    "type": "Icon",
+    "contexts": [
+      "link[rel=\"icon\"]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/images/83fZLp6koYWY8KMzlaKAUGGRyPU.png",
+    "type": "Icon",
+    "contexts": [
+      "link[rel=\"apple-touch-icon\"]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/sites/4PqOjsh2F1CdoosiO3u6NJ/react.h4riJQgn.mjs",
+    "type": "Other",
+    "contexts": [
+      "link[rel=\"preload\"]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/sites/4PqOjsh2F1CdoosiO3u6NJ/rolldown-runtime.BRwTesTf.mjs",
+    "type": "Other",
+    "contexts": [
+      "link[rel=\"preload\"]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/sites/4PqOjsh2F1CdoosiO3u6NJ/motion.Cm3N3YPA.mjs",
+    "type": "Other",
+    "contexts": [
+      "link[rel=\"preload\"]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/sites/4PqOjsh2F1CdoosiO3u6NJ/framer.Bytnv6Xs.mjs",
+    "type": "Other",
+    "contexts": [
+      "link[rel=\"preload\"]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/sites/4PqOjsh2F1CdoosiO3u6NJ/shared-lib.Bb2ahq_L.mjs",
+    "type": "Other",
+    "contexts": [
+      "link[rel=\"preload\"]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/sites/4PqOjsh2F1CdoosiO3u6NJ/tWupruMcVx-Ri1omwPPjfkiA3K5LeHIdZQG6Nw-5_n4.CpSiu4SF.mjs",
+    "type": "Other",
+    "contexts": [
+      "link[rel=\"preload\"]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/images/6XBAhuGJ3SPUlJMWJqbkRw8E.png",
+    "type": "Image",
+    "contexts": [
+      "meta[og:image]",
+      "meta[twitter:image]"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v20/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4x5hg2a2c.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v20/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4x2hg2a2c.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v20/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4xtRg2a2c.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v20/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4xthg2a2c.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v20/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4xpxg2a2c.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v20/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4xuhg2a2c.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v20/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4x6Rg2a2c.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v20/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4xxhg2a2c.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v20/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4xxxg2a2c.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v20/t5s6IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4xyRg2.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v16/t5sJIQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4bxTDHg_ugnAakp5Wbyc5qU4LBMUM.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v16/t5sJIQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4bxTDHg_ugnAakp8ubyc5qU4LBMUM.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v16/t5sJIQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4bxTDHg_ugnAakpyycyc5qU4LBMUM.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v16/t5sJIQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4bxTDHg_ugnAakp2Kcyc5qU4LBMUM.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/googlesansflex/v20/t5sJIQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8Ju1x6sKCyp0l9sI40swNJwInycYAJzz0m7kJ4qFQOJBOjLvDSndo0SKMpKSTzwliVdHAy4bxTDHg_ugnAakpxWcyc5qU4LBMUM.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/EOr0mi4hNtlgWNn9if640EZzXCo.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/Y9k9QrlZAqio88Klkmbd8VoMQc.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/b6Y37FthZeALduNqHicBT6FutY.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/I11LrmuBDQZweplJ62KkVsklU5Y.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/UjFZPDy3qGuDktQM4q9CxhKfIa8.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/8exwVHJy2DhJ4N5prYlVMrEKmQ.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/UTeedEK21hO5jDxEUldzdScUqpg.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/Ig8B8nzy11hzIWEIYnkg91sofjo.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/qITWJ2WdG0wrgQPDb8lvnYnTXDg.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/qctQFoJqJ9aIbRSIp0AhCQpFxn8.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/2uIBiALfCHVpWbHqRMZutfT7giU.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/Zwfz6xbVe5pmcWRJRgBDHnMkOkI.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/U9LaDDmbRhzX3sB8g8glTy5feTE.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/tVew2LzXJ1t7QfxP1gdTIdj2o0g.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/DF7bjCRmStYPqSb945lAlMfCCVQ.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/bHYNJqzTyl2lqvmMiRRS6Y16Es.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/vebZUMjGyKkYsfcY73iwWTzLNag.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/gazZKZuUEtvr9ULhdA4SprP0AZ0.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/pe8RoujoPxuTZhqoNzYqHX2MXA.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/teGhWnhH3bCqefKGsIsqFy3hK8.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/qQHxgTnEk6Czu1yW4xS82HQWFOk.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/MJ3N6lfN4iP5Um8rJGqLYl03tE.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/PfdOpgzFf7N2Uye9JX7xRKYTgSc.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  },
+  {
+    "url": "https://framerusercontent.com/assets/0SEEmmWc3vovhaai4RlRQSWRrz0.woff2",
+    "type": "Font",
+    "contexts": [
+      "css url()"
+    ],
+    "notes": null
+  }
+]

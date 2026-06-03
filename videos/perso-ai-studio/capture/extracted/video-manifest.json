@@ -1,0 +1,68 @@
+[
+  {
+    "index": 0,
+    "url": "https://asset.perso.ai/videos/studio_perso/usecase_01.mp4",
+    "filename": "usecase_01.mp4",
+    "width": 737,
+    "height": 409,
+    "heading": "MeetOurService",
+    "caption": "",
+    "ariaLabel": "",
+    "preview": "assets/videos/previews/video-0-preview.png"
+  },
+  {
+    "index": 1,
+    "url": "https://asset.perso.ai/videos/studio_perso/usecase_02.mp4",
+    "filename": "usecase_02.mp4",
+    "width": 737,
+    "height": 409,
+    "heading": "MeetOurService",
+    "caption": "",
+    "ariaLabel": "",
+    "preview": "assets/videos/previews/video-1-preview.png"
+  },
+  {
+    "index": 2,
+    "url": "https://asset.perso.ai/videos/studio_perso/usecase_03.mp4",
+    "filename": "usecase_03.mp4",
+    "width": 737,
+    "height": 409,
+    "heading": "MeetOurService",
+    "caption": "",
+    "ariaLabel": "",
+    "preview": "assets/videos/previews/video-2-preview.png"
+  },
+  {
+    "index": 3,
+    "url": "https://asset.perso.ai/videos/studio_perso/usecase_04.mp4",
+    "filename": "usecase_04.mp4",
+    "width": 737,
+    "height": 409,
+    "heading": "MeetOurService",
+    "caption": "",
+    "ariaLabel": "",
+    "preview": "assets/videos/previews/video-3-preview.png"
+  },
+  {
+    "index": 4,
+    "url": "https://asset.perso.ai/videos/studio_perso/usecase_05.mp4",
+    "filename": "usecase_05.mp4",
+    "width": 737,
+    "height": 409,
+    "heading": "MeetOurService",
+    "caption": "",
+    "ariaLabel": "",
+    "preview": "assets/videos/previews/video-4-preview.png"
+  },
+  {
+    "index": 5,
+    "url": "https://asset.perso.ai/videos/studio_perso/dynamic_avatar.mp4",
+    "filename": "dynamic_avatar.mp4",
+    "width": 927,
+    "height": 599,
+    "heading": "최상의 결과를 위해 선별된 AI 휴먼",
+    "caption": "",
+    "ariaLabel": "",
+    "preview": "assets/videos/previews/video-5-preview.png"
+  }
+]
